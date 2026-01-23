@@ -100,7 +100,7 @@
     "jsonwebtoken": "9.0.2",
     "keyv": "5.3.3",
     "lexical": "0.31.0",
-    "lodash": "4.17.21",
+    "lodash": "4.17.23",
     "lru-cache": "11.1.0",
     "lucide-react": "0.507.0",
     "markdown-it": "14.1.0",
